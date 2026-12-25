@@ -1,0 +1,25 @@
+provider,condition,clip,keyterms,reference,hypothesis,wer,substitutions,deletions,insertions,refWords,partialLatencyMedianMs,partialLatencyP95Ms,finalLatencyMedianMs,audioSec,wallSec,rtf
+sherpa-onnx,clean,clip01,on,tolong nyalakan mode belajar sekarang,tolong menyalakan mode belajar sekarang,0.2,1,0,0,5,544,886,452,3.69,3.63,0.984
+sherpa-onnx,clean,clip02,on,waktunya mulai kerja hari ini,waktunya mulai kerja hari ini,0,0,0,0,5,596,850,804,4.18,4.1,0.981
+sherpa-onnx,clean,clip03,on,buka mode santai buat nonton malam ini,buka mode santai buat nonton malam ini,0,0,0,0,7,450,900,1356,6.17,6.14,0.995
+sherpa-onnx,clean,clip04,on,buka spotify sama visual studio code,buka spotify sama visual studio code,0,0,0,0,6,446,602,1010,5.65,5.63,0.996
+sherpa-onnx,clean,clip05,on,nyalain gaming mode buka discord sama steam,nyalain gaming mode buka discord sama steam,0,0,0,0,7,430,481,1388,6.17,6.13,0.994
+sherpa-onnx,clean,clip06,on,tolong jalankan work mode dan buka github,tolong jalankan worthmood dan buka github,0.2857,1,1,0,7,352,447,1341,5.59,5.52,0.988
+sherpa-onnx,clean,clip07,on,buka zoom untuk rapat online sekarang,bukazoom untuk rapat online sekarang,0.3333,1,1,0,6,437,554,1752,5.18,5.13,0.99
+sherpa-onnx,clean,clip08,on,aktifkan mode rapat dan matikan mikrofon,aktifkan mode rapat dan matikan mikrofon,0,0,0,0,6,387,446,1130,5.35,5.31,0.992
+sherpa-onnx,clean,clip09,on,atur volume speaker jadi setengah lalu buka youtube,atur vlong speaker jadi setengah lalu buka youtube,0.125,1,0,0,8,313,694,1192,5.18,5.13,0.99
+sherpa-onnx,clean,clip10,on,waktunya mabar buka game sama discord,waktunya mabar buka game sama discord,0,0,0,0,6,470,656,1030,5.18,5.13,0.99
+sherpa-onnx,clean,clip11,on,kunci layar komputer sekarang,kunci layar komputer sekarang,0,0,0,0,4,689,842,1388,4.52,4.53,1.001
+sherpa-onnx,clean,clip12,on,buka spreadsheet tugas kuliah di browser,buka spredsheet tugas kuliah di browser,0.1667,1,0,0,6,274,387,1225,4.91,4.92,1.004
+sherpa-onnx,noise,clip01,on,tolong nyalakan mode belajar sekarang,tolong nyalakan mode belajar sekarang,0,0,0,0,5,309,581,1082,6.42,6.42,1
+sherpa-onnx,noise,clip02,on,waktunya mulai kerja hari ini,waktunya mulai kerja hari ini,0,0,0,0,5,642,748,931,4.18,4.11,0.983
+sherpa-onnx,noise,clip03,on,buka mode santai buat nonton malam ini,buka mode santai buat nonton malam ini,0,0,0,0,7,166,217,872,5.91,5.93,1.004
+sherpa-onnx,noise,clip04,on,buka spotify sama visual studio code,buka spotify sama visual studio,0.1667,0,1,0,6,529,555,1439,5.57,5.54,0.995
+sherpa-onnx,noise,clip05,on,nyalain gaming mode buka discord sama steam,nyalain game word bukan diskon sama steam,0.5714,4,0,0,7,100,548,845,6.27,6.22,0.993
+sherpa-onnx,noise,clip06,on,tolong jalankan work mode dan buka github,tolong menjalankan wordmood dan buka github,0.4286,2,1,0,7,308,370,1012,4.61,4.63,1.006
+sherpa-onnx,noise,clip07,on,buka zoom untuk rapat online sekarang,bukazoom untuk rapat online sekarang,0.3333,1,1,0,6,453,824,1322,4.48,4.42,0.987
+sherpa-onnx,noise,clip08,on,aktifkan mode rapat dan matikan mikrofon,aktifkan mode rapat dan matikan mikrofon,0,0,0,0,6,115,186,1009,6.85,6.83,0.997
+sherpa-onnx,noise,clip09,on,atur volume speaker jadi setengah lalu buka youtube,atur volume speaker jadi setengah lalu kayu,0.25,1,1,0,8,375,546,1364,5.03,5.02,0.998
+sherpa-onnx,noise,clip10,on,waktunya mabar buka game sama discord,waktunya babar kaget sama discor,0.6667,3,1,0,6,351,684,891,4.86,4.83,0.993
+sherpa-onnx,noise,clip11,on,kunci layar komputer sekarang,kunci layar komputer sekarang,0,0,0,0,4,489,509,1107,3.39,3.33,0.981
+sherpa-onnx,noise,clip12,on,buka spreadsheet tugas kuliah di browser,bukas prinsip tugas kuliah di browser,0.3333,2,0,0,6,316,372,766,3.86,3.83,0.991

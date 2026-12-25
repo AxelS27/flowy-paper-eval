@@ -1,0 +1,1495 @@
+{
+  "engines": {
+    "zipformer": {
+      "in_scope_total": 16,
+      "in_scope_correct_match": 16,
+      "in_scope_ambiguous": 0,
+      "in_scope_safe_abort": 0,
+      "in_scope_wrong_match": 0,
+      "out_scope_total": 8,
+      "out_scope_safe_abort": 5,
+      "out_scope_ambiguous": 0,
+      "out_scope_overmatch": 3,
+      "typo_clips_total": 7,
+      "typo_clips_recovered": 7,
+      "offline_in_scope_correct": 3,
+      "offline_in_scope_ambig": 5,
+      "offline_in_scope_abort": 8,
+      "offline_in_scope_wrong": 0,
+      "latencies_ms": [
+        874,
+        3426,
+        3600,
+        817,
+        1212,
+        775,
+        3423,
+        2773,
+        1350,
+        873,
+        863,
+        1961,
+        4115,
+        3426,
+        3600,
+        927,
+        2165,
+        2137,
+        3423,
+        2773,
+        872,
+        1684,
+        863,
+        907
+      ]
+    },
+    "dg_off": {
+      "in_scope_total": 16,
+      "in_scope_correct_match": 16,
+      "in_scope_ambiguous": 0,
+      "in_scope_safe_abort": 0,
+      "in_scope_wrong_match": 0,
+      "out_scope_total": 8,
+      "out_scope_safe_abort": 5,
+      "out_scope_ambiguous": 0,
+      "out_scope_overmatch": 3,
+      "typo_clips_total": 3,
+      "typo_clips_recovered": 3,
+      "offline_in_scope_correct": 4,
+      "offline_in_scope_ambig": 8,
+      "offline_in_scope_abort": 4,
+      "offline_in_scope_wrong": 0,
+      "latencies_ms": [
+        2765,
+        1789,
+        2175,
+        1289,
+        2195,
+        1371,
+        1298,
+        2224,
+        1770,
+        597,
+        846,
+        1352,
+        946,
+        1789,
+        1890,
+        823,
+        931,
+        1371,
+        1298,
+        2449,
+        1770,
+        1253,
+        846,
+        1352
+      ]
+    },
+    "dg_on": {
+      "in_scope_total": 16,
+      "in_scope_correct_match": 16,
+      "in_scope_ambiguous": 0,
+      "in_scope_safe_abort": 0,
+      "in_scope_wrong_match": 0,
+      "out_scope_total": 8,
+      "out_scope_safe_abort": 5,
+      "out_scope_ambiguous": 0,
+      "out_scope_overmatch": 3,
+      "typo_clips_total": 4,
+      "typo_clips_recovered": 4,
+      "offline_in_scope_correct": 4,
+      "offline_in_scope_ambig": 8,
+      "offline_in_scope_abort": 4,
+      "offline_in_scope_wrong": 0,
+      "latencies_ms": [
+        847,
+        1789,
+        547,
+        1289,
+        970,
+        1373,
+        1298,
+        1738,
+        1770,
+        2645,
+        846,
+        2893,
+        2703,
+        1789,
+        1639,
+        2669,
+        2856,
+        1373,
+        1298,
+        775,
+        1770,
+        943,
+        846,
+        783
+      ]
+    }
+  },
+  "per_run": [
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip01",
+      "wer": 0.2,
+      "hyp": "tolong menyalakan mode belajar sekarang",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 874,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip02",
+      "wer": 0,
+      "hyp": "waktunya mulai kerja hari ini",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 3426,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip03",
+      "wer": 0,
+      "hyp": "buka mode santai buat nonton malam ini",
+      "expected": "routine_chill_night",
+      "online_stage": "stage2_gemini",
+      "online_ms": 3600,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_chill_night"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip04",
+      "wer": 0,
+      "hyp": "buka spotify sama visual studio code",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 817,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip05",
+      "wer": 0,
+      "hyp": "nyalain gaming mode buka discord sama steam",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1212,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_gaming_time",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip06",
+      "wer": 0.2857,
+      "hyp": "tolong jalankan worthmood dan buka github",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 775,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip07",
+      "wer": 0.3333,
+      "hyp": "bukazoom untuk rapat online sekarang",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 3423,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip08",
+      "wer": 0,
+      "hyp": "aktifkan mode rapat dan matikan mikrofon",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 2773,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip09",
+      "wer": 0.125,
+      "hyp": "atur vlong speaker jadi setengah lalu buka youtube",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 1350,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_chill_night"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip10",
+      "wer": 0,
+      "hyp": "waktunya mabar buka game sama discord",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 873,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip11",
+      "wer": 0,
+      "hyp": "kunci layar komputer sekarang",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 863,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "clean",
+      "clip": "clip12",
+      "wer": 0.1667,
+      "hyp": "buka spredsheet tugas kuliah di browser",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 1961,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip01",
+      "wer": 0,
+      "hyp": "tolong nyalakan mode belajar sekarang",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 4115,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip02",
+      "wer": 0,
+      "hyp": "waktunya mulai kerja hari ini",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 3426,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip03",
+      "wer": 0,
+      "hyp": "buka mode santai buat nonton malam ini",
+      "expected": "routine_chill_night",
+      "online_stage": "stage2_gemini",
+      "online_ms": 3600,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_chill_night"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip04",
+      "wer": 0.1667,
+      "hyp": "buka spotify sama visual studio",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 927,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip05",
+      "wer": 0.5714,
+      "hyp": "nyalain game word bukan diskon sama steam",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 2165,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip06",
+      "wer": 0.4286,
+      "hyp": "tolong menjalankan wordmood dan buka github",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 2137,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip07",
+      "wer": 0.3333,
+      "hyp": "bukazoom untuk rapat online sekarang",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 3423,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip08",
+      "wer": 0,
+      "hyp": "aktifkan mode rapat dan matikan mikrofon",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 2773,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip09",
+      "wer": 0.25,
+      "hyp": "atur volume speaker jadi setengah lalu kayu",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 872,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip10",
+      "wer": 0.6667,
+      "hyp": "waktunya babar kaget sama discor",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1684,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip11",
+      "wer": 0,
+      "hyp": "kunci layar komputer sekarang",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 863,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "zipformer",
+      "cond": "noise",
+      "clip": "clip12",
+      "wer": 0.3333,
+      "hyp": "bukas prinsip tugas kuliah di browser",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 907,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip01",
+      "wer": 0,
+      "hyp": "Tolong nyalakan mode belajar sekarang.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 2765,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip02",
+      "wer": 0,
+      "hyp": "Waktunya mulai kerja hari ini.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1789,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip03",
+      "wer": 0,
+      "hyp": "Buka mode santai buat nonton malam ini.",
+      "expected": "routine_chill_night",
+      "online_stage": "stage2_gemini",
+      "online_ms": 2175,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_chill_night"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip04",
+      "wer": 0,
+      "hyp": "Buka Spotify sama Visual Studio Code.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1289,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip05",
+      "wer": 0,
+      "hyp": "Nyalain gaming mode buka Discord sama Steam.",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 2195,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_gaming_time",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip06",
+      "wer": 0,
+      "hyp": "Tolong jalankan work mode dan buka GitHub.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1371,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip07",
+      "wer": 0,
+      "hyp": "Buka Zoom untuk rapat online sekarang.",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1298,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip08",
+      "wer": 0,
+      "hyp": "Aktifkan mode rapat dan matikan mikrofon.",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 2224,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip09",
+      "wer": 0,
+      "hyp": "Atur volume speaker jadi setengah lalu buka YouTube.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 1770,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_chill_night"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip10",
+      "wer": 0,
+      "hyp": "Waktunya mabar buka game sama Discord.",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 597,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip11",
+      "wer": 0,
+      "hyp": "Kunci layar komputer sekarang.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 846,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "clean",
+      "clip": "clip12",
+      "wer": 0,
+      "hyp": "Buka spreadsheet tugas kuliah di browser.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 1352,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip01",
+      "wer": 0.2,
+      "hyp": "Nyalakan mode belajar sekarang",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 946,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip02",
+      "wer": 0,
+      "hyp": "Waktunya mulai kerja hari ini.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1789,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip03",
+      "wer": 0.1429,
+      "hyp": "Buka mode satu buat nonton malam ini",
+      "expected": "routine_chill_night",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1890,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_chill_night"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip04",
+      "wer": 0,
+      "hyp": "Buka Spotify sama Visual Studio code.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 823,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip05",
+      "wer": 0.1429,
+      "hyp": "Nyalain gaming mode buka discord sama",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 931,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_gaming_time",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip06",
+      "wer": 0,
+      "hyp": "Tolong jalankan work mode dan buka GitHub.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1371,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip07",
+      "wer": 0,
+      "hyp": "Buka Zoom untuk rapat online sekarang.",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1298,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip08",
+      "wer": 0.3333,
+      "hyp": "Aktif mode rapat dan matikan microphone.",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 2449,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip09",
+      "wer": 0,
+      "hyp": "Atur volume speaker jadi setengah lalu buka YouTube.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 1770,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_chill_night"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip10",
+      "wer": 0,
+      "hyp": "Waktunya mabar, buka game sama Discord.",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1253,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip11",
+      "wer": 0,
+      "hyp": "Kunci layar komputer sekarang.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 846,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_off",
+      "cond": "noise",
+      "clip": "clip12",
+      "wer": 0,
+      "hyp": "Buka spreadsheet tugas kuliah di browser.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 1352,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip01",
+      "wer": 0,
+      "hyp": "Tolong nyalakan Mode Belajar sekarang.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 847,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip02",
+      "wer": 0,
+      "hyp": "Waktunya mulai kerja hari ini.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1789,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip03",
+      "wer": 0,
+      "hyp": "Buka Mode Santai buat nonton malam ini.",
+      "expected": "routine_chill_night",
+      "online_stage": "stage2_gemini",
+      "online_ms": 547,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_chill_night"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip04",
+      "wer": 0,
+      "hyp": "Buka Spotify sama Visual Studio Code.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1289,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip05",
+      "wer": 0,
+      "hyp": "Nyalain Gaming Mode buka Discord sama Steam.",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 970,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_gaming_time",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip06",
+      "wer": 0,
+      "hyp": "Tolong jalankan Work Mode dan buka GitHub.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1373,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip07",
+      "wer": 0,
+      "hyp": "Buka Zoom untuk rapat online sekarang.",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1298,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip08",
+      "wer": 0,
+      "hyp": "Aktifkan Mode Rapat dan matikan mikrofon.",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1738,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip09",
+      "wer": 0,
+      "hyp": "Atur volume speaker jadi setengah lalu buka YouTube.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 1770,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_chill_night"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip10",
+      "wer": 0,
+      "hyp": "Waktunya Mabar buka game sama Discord.",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 2645,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip11",
+      "wer": 0,
+      "hyp": "Kunci layar komputer sekarang.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 846,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "clean",
+      "clip": "clip12",
+      "wer": 0,
+      "hyp": "Buka Spreadsheet tugas kuliah di browser.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 2893,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip01",
+      "wer": 0.4,
+      "hyp": "Silakan Mode Belajar sekarang.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 2703,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip02",
+      "wer": 0,
+      "hyp": "Waktunya mulai kerja hari ini.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1789,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip03",
+      "wer": 0.1429,
+      "hyp": "Buka Mode Buat Nonton Malam Ini",
+      "expected": "routine_chill_night",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1639,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_chill_night"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip04",
+      "wer": 0.1667,
+      "hyp": "Buka Spotify sama Visual Steudiocode. Code.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 2669,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip05",
+      "wer": 0.1429,
+      "hyp": "Nyalain Gaming Mode, buka Discord sama",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 2856,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_gaming_time",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip06",
+      "wer": 0,
+      "hyp": "Tolong jalankan Work Mode dan buka GitHub.",
+      "expected": "routine_work_mode",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1373,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_work_mode"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip07",
+      "wer": 0,
+      "hyp": "Buka Zoom untuk rapat online sekarang.",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 1298,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip08",
+      "wer": 0.3333,
+      "hyp": "Aktif Mode Rapat dan matikan microphone.",
+      "expected": "routine_meeting_stealth",
+      "online_stage": "stage2_gemini",
+      "online_ms": 775,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_meeting_stealth"
+      },
+      "offline_decision": {
+        "status": "ambiguous",
+        "candidateIds": [
+          "routine_work_mode",
+          "routine_meeting_stealth",
+          "routine_chill_night"
+        ]
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip09",
+      "wer": 0,
+      "hyp": "Atur volume speaker jadi setengah lalu buka YouTube.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 1770,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_chill_night"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip10",
+      "wer": 0,
+      "hyp": "Waktunya Mabar, buka game sama Discord.",
+      "expected": "routine_gaming_time",
+      "online_stage": "stage2_gemini",
+      "online_ms": 943,
+      "online_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      },
+      "offline_decision": {
+        "status": "match",
+        "routineId": "routine_gaming_time"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip11",
+      "wer": 0,
+      "hyp": "Kunci layar komputer sekarang.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 846,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    },
+    {
+      "eng": "dg_on",
+      "cond": "noise",
+      "clip": "clip12",
+      "wer": 0,
+      "hyp": "Buka Spreadsheet Tugas Kuliah di browser.",
+      "expected": null,
+      "online_stage": "stage2_gemini",
+      "online_ms": 783,
+      "online_decision": {
+        "status": "no_match"
+      },
+      "offline_decision": {
+        "status": "no_match"
+      }
+    }
+  ]
+}

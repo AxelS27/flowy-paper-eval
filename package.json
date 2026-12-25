@@ -1,0 +1,114 @@
+{
+  "name": "flowy-desktop",
+  "version": "1.0.5",
+  "description": "Flowy Desktop - Gamified & Playful Voice Automation for Windows",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "concurrently -k \"vite\" \"wait-on tcp:5173 && npm run electron:dev\"",
+    "electron:dev": "npm run build:electron && cross-env VITE_DEV_SERVER_URL=http://localhost:5173 electron .",
+    "build:native": "node scripts/build-native.cjs",
+    "build:electron": "tsc -p tsconfig.electron.json && npm run build:native",
+    "build:renderer": "vite build",
+    "build": "npm run build:electron && npm run build:renderer",
+    "start": "electron .",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.electron.json --noEmit",
+    "test:ai-router": "tsc -p tsconfig.electron.json && node --test tests/ai-router.spec.cjs",
+    "test:stt": "tsc -p tsconfig.electron.json && node --test tests/stt*.spec.cjs",
+    "download:stt-model": "node scripts/download-stt-model.cjs",
+    "eval:stt": "tsc -p tsconfig.electron.json && node scripts/eval-stt.cjs",
+    "test": "npm run build && playwright test",
+    "dist:win": "npm run build && electron-builder --win --publish never",
+    "release:win": "npm run build && electron-builder --win --publish always"
+  },
+  "build": {
+    "appId": "com.flowy.desktop",
+    "productName": "Flowy",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "!dist-electron/native/**/*",
+      ".env",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "node_modules/sherpa-onnx-*/**",
+      "dist-electron/backend/stt/providers/sherpaOnnxWorker.js"
+    ],
+    "extraResources": [
+      {
+        "from": "dist-electron/native",
+        "to": "native"
+      },
+      {
+        "from": "models/sherpa-onnx-streaming-zipformer2-id",
+        "to": "models/sherpa-onnx-streaming-zipformer2-id"
+      }
+    ],
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "AxelS27",
+        "repo": "flowy",
+        "releaseType": "release"
+      }
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Flowy",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico"
+    }
+  },
+  "dependencies": {
+    "@google/genai": "^2.28.0",
+    "canvas-confetti": "^1.9.4",
+    "clsx": "^2.1.1",
+    "electron-updater": "^6.8.11",
+    "framer-motion": "^11.18.2",
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sherpa-onnx-node": "^2.0.4",
+    "tailwind-merge": "^2.6.0",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^22.13.1",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3",
+    "electron": "^34.2.0",
+    "electron-builder": "^26.18.0",
+    "postcss": "^8.5.2",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "wait-on": "^8.0.2"
+  }
+}

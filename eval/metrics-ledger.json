@@ -1,0 +1,1429 @@
+{
+  "repo_root": ".",
+  "strata_definition": {
+    "pure_id": [
+      "clip01",
+      "clip02",
+      "clip03",
+      "clip08",
+      "clip11"
+    ],
+    "code_switched_id_en": [
+      "clip04",
+      "clip05",
+      "clip06",
+      "clip07",
+      "clip09",
+      "clip10",
+      "clip12"
+    ]
+  },
+  "asr": {
+    "sherpa_zipformer_int8": {
+      "label": "Local Zipformer2 INT8",
+      "source_file": "results-zipformer.csv",
+      "slices": {
+        "all": {
+          "n_clips": 24,
+          "ref_words": 146,
+          "substitutions": 18,
+          "deletions": 7,
+          "insertions": 0,
+          "total_errors": 25,
+          "pooled_wer_pct": 17.12,
+          "mean_clip_wer_pct": 16.09,
+          "sd_clip_wer_pct": 20.02,
+          "exact_match_count": 12,
+          "exact_match_pct": 50.0,
+          "partial_latency_median_ms": {
+            "median": 408.5,
+            "iqr": 162.75,
+            "mean": 397.54,
+            "min": 100.0,
+            "max": 689.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 554.5,
+            "iqr": 260.75,
+            "mean": 578.54,
+            "min": 186.0,
+            "max": 900.0
+          },
+          "final_latency_median_ms": {
+            "median": 1094.5,
+            "iqr": 423.75,
+            "mean": 1112.83,
+            "min": 452.0,
+            "max": 1752.0
+          },
+          "mean_rtf": 0.993
+        },
+        "clean": {
+          "n_clips": 12,
+          "ref_words": 73,
+          "substitutions": 5,
+          "deletions": 2,
+          "insertions": 0,
+          "total_errors": 7,
+          "pooled_wer_pct": 9.59,
+          "mean_clip_wer_pct": 9.26,
+          "sd_clip_wer_pct": 12.55,
+          "exact_match_count": 7,
+          "exact_match_pct": 58.33,
+          "partial_latency_median_ms": {
+            "median": 441.5,
+            "iqr": 110.25,
+            "mean": 449.0,
+            "min": 274.0,
+            "max": 689.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 629.0,
+            "iqr": 371.5,
+            "mean": 645.42,
+            "min": 387.0,
+            "max": 900.0
+          },
+          "final_latency_median_ms": {
+            "median": 1208.5,
+            "iqr": 339.0,
+            "mean": 1172.33,
+            "min": 452.0,
+            "max": 1752.0
+          },
+          "mean_rtf": 0.992
+        },
+        "noise": {
+          "n_clips": 12,
+          "ref_words": 73,
+          "substitutions": 13,
+          "deletions": 5,
+          "insertions": 0,
+          "total_errors": 18,
+          "pooled_wer_pct": 24.66,
+          "mean_clip_wer_pct": 22.92,
+          "sd_clip_wer_pct": 24.06,
+          "exact_match_count": 5,
+          "exact_match_pct": 41.67,
+          "partial_latency_median_ms": {
+            "median": 333.5,
+            "iqr": 189.5,
+            "mean": 346.08,
+            "min": 100.0,
+            "max": 642.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 547.0,
+            "iqr": 235.25,
+            "mean": 511.67,
+            "min": 186.0,
+            "max": 824.0
+          },
+          "final_latency_median_ms": {
+            "median": 1010.5,
+            "iqr": 274.5,
+            "mean": 1053.33,
+            "min": 766.0,
+            "max": 1439.0
+          },
+          "mean_rtf": 0.994
+        },
+        "pure_id_all": {
+          "n_clips": 10,
+          "ref_words": 54,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "total_errors": 1,
+          "pooled_wer_pct": 1.85,
+          "mean_clip_wer_pct": 2.0,
+          "sd_clip_wer_pct": 6.32,
+          "exact_match_count": 9,
+          "exact_match_pct": 90.0,
+          "partial_latency_median_ms": {
+            "median": 469.5,
+            "iqr": 254.5,
+            "mean": 438.7,
+            "min": 115.0,
+            "max": 689.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 664.5,
+            "iqr": 386.25,
+            "mean": 616.5,
+            "min": 186.0,
+            "max": 900.0
+          },
+          "final_latency_median_ms": {
+            "median": 1045.5,
+            "iqr": 237.5,
+            "mean": 1013.1,
+            "min": 452.0,
+            "max": 1388.0
+          },
+          "mean_rtf": 0.992
+        },
+        "pure_id_clean": {
+          "n_clips": 5,
+          "ref_words": 27,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "total_errors": 1,
+          "pooled_wer_pct": 3.7,
+          "mean_clip_wer_pct": 4.0,
+          "sd_clip_wer_pct": 8.94,
+          "exact_match_count": 4,
+          "exact_match_pct": 80.0,
+          "partial_latency_median_ms": {
+            "median": 544.0,
+            "iqr": 146.0,
+            "mean": 533.2,
+            "min": 387.0,
+            "max": 689.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 850.0,
+            "iqr": 44.0,
+            "mean": 784.8,
+            "min": 446.0,
+            "max": 900.0
+          },
+          "final_latency_median_ms": {
+            "median": 1130.0,
+            "iqr": 552.0,
+            "mean": 1026.0,
+            "min": 452.0,
+            "max": 1388.0
+          },
+          "mean_rtf": 0.991
+        },
+        "pure_id_noise": {
+          "n_clips": 5,
+          "ref_words": 27,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "total_errors": 0,
+          "pooled_wer_pct": 0.0,
+          "mean_clip_wer_pct": 0.0,
+          "sd_clip_wer_pct": 0.0,
+          "exact_match_count": 5,
+          "exact_match_pct": 100.0,
+          "partial_latency_median_ms": {
+            "median": 309.0,
+            "iqr": 323.0,
+            "mean": 344.2,
+            "min": 115.0,
+            "max": 642.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 509.0,
+            "iqr": 364.0,
+            "mean": 448.2,
+            "min": 186.0,
+            "max": 748.0
+          },
+          "final_latency_median_ms": {
+            "median": 1009.0,
+            "iqr": 151.0,
+            "mean": 1000.2,
+            "min": 872.0,
+            "max": 1107.0
+          },
+          "mean_rtf": 0.993
+        },
+        "code_switched_all": {
+          "n_clips": 14,
+          "ref_words": 92,
+          "substitutions": 17,
+          "deletions": 7,
+          "insertions": 0,
+          "total_errors": 24,
+          "pooled_wer_pct": 26.09,
+          "mean_clip_wer_pct": 26.15,
+          "sd_clip_wer_pct": 20.5,
+          "exact_match_count": 3,
+          "exact_match_pct": 21.43,
+          "partial_latency_median_ms": {
+            "median": 363.5,
+            "iqr": 130.0,
+            "mean": 368.14,
+            "min": 100.0,
+            "max": 529.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 551.0,
+            "iqr": 187.0,
+            "mean": 551.43,
+            "min": 370.0,
+            "max": 824.0
+          },
+          "final_latency_median_ms": {
+            "median": 1208.5,
+            "iqr": 347.75,
+            "mean": 1184.07,
+            "min": 766.0,
+            "max": 1752.0
+          },
+          "mean_rtf": 0.994
+        },
+        "code_switched_clean": {
+          "n_clips": 7,
+          "ref_words": 46,
+          "substitutions": 4,
+          "deletions": 2,
+          "insertions": 0,
+          "total_errors": 6,
+          "pooled_wer_pct": 13.04,
+          "mean_clip_wer_pct": 13.01,
+          "sd_clip_wer_pct": 14.0,
+          "exact_match_count": 3,
+          "exact_match_pct": 42.86,
+          "partial_latency_median_ms": {
+            "median": 430.0,
+            "iqr": 109.0,
+            "mean": 388.86,
+            "min": 274.0,
+            "max": 470.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 554.0,
+            "iqr": 165.0,
+            "mean": 545.86,
+            "min": 387.0,
+            "max": 694.0
+          },
+          "final_latency_median_ms": {
+            "median": 1225.0,
+            "iqr": 253.5,
+            "mean": 1276.86,
+            "min": 1010.0,
+            "max": 1752.0
+          },
+          "mean_rtf": 0.993
+        },
+        "code_switched_noise": {
+          "n_clips": 7,
+          "ref_words": 46,
+          "substitutions": 13,
+          "deletions": 5,
+          "insertions": 0,
+          "total_errors": 18,
+          "pooled_wer_pct": 39.13,
+          "mean_clip_wer_pct": 39.29,
+          "sd_clip_wer_pct": 17.64,
+          "exact_match_count": 0,
+          "exact_match_pct": 0.0,
+          "partial_latency_median_ms": {
+            "median": 351.0,
+            "iqr": 102.0,
+            "mean": 347.43,
+            "min": 100.0,
+            "max": 529.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 548.0,
+            "iqr": 160.5,
+            "mean": 557.0,
+            "min": 370.0,
+            "max": 824.0
+          },
+          "final_latency_median_ms": {
+            "median": 1012.0,
+            "iqr": 475.0,
+            "mean": 1091.29,
+            "min": 766.0,
+            "max": 1439.0
+          },
+          "mean_rtf": 0.995
+        }
+      },
+      "non_zero_error_clips": [
+        {
+          "clip": "clip01",
+          "condition": "clean",
+          "stratum": "pure_id",
+          "reference": "tolong nyalakan mode belajar sekarang",
+          "hypothesis": "tolong menyalakan mode belajar sekarang",
+          "wer_pct": 20.0,
+          "S": 1,
+          "D": 0,
+          "I": 0,
+          "refWords": 5
+        },
+        {
+          "clip": "clip06",
+          "condition": "clean",
+          "stratum": "code_switched_id_en",
+          "reference": "tolong jalankan work mode dan buka github",
+          "hypothesis": "tolong jalankan worthmood dan buka github",
+          "wer_pct": 28.57,
+          "S": 1,
+          "D": 1,
+          "I": 0,
+          "refWords": 7
+        },
+        {
+          "clip": "clip07",
+          "condition": "clean",
+          "stratum": "code_switched_id_en",
+          "reference": "buka zoom untuk rapat online sekarang",
+          "hypothesis": "bukazoom untuk rapat online sekarang",
+          "wer_pct": 33.33,
+          "S": 1,
+          "D": 1,
+          "I": 0,
+          "refWords": 6
+        },
+        {
+          "clip": "clip09",
+          "condition": "clean",
+          "stratum": "code_switched_id_en",
+          "reference": "atur volume speaker jadi setengah lalu buka youtube",
+          "hypothesis": "atur vlong speaker jadi setengah lalu buka youtube",
+          "wer_pct": 12.5,
+          "S": 1,
+          "D": 0,
+          "I": 0,
+          "refWords": 8
+        },
+        {
+          "clip": "clip12",
+          "condition": "clean",
+          "stratum": "code_switched_id_en",
+          "reference": "buka spreadsheet tugas kuliah di browser",
+          "hypothesis": "buka spredsheet tugas kuliah di browser",
+          "wer_pct": 16.67,
+          "S": 1,
+          "D": 0,
+          "I": 0,
+          "refWords": 6
+        },
+        {
+          "clip": "clip04",
+          "condition": "noise",
+          "stratum": "code_switched_id_en",
+          "reference": "buka spotify sama visual studio code",
+          "hypothesis": "buka spotify sama visual studio",
+          "wer_pct": 16.67,
+          "S": 0,
+          "D": 1,
+          "I": 0,
+          "refWords": 6
+        },
+        {
+          "clip": "clip05",
+          "condition": "noise",
+          "stratum": "code_switched_id_en",
+          "reference": "nyalain gaming mode buka discord sama steam",
+          "hypothesis": "nyalain game word bukan diskon sama steam",
+          "wer_pct": 57.14,
+          "S": 4,
+          "D": 0,
+          "I": 0,
+          "refWords": 7
+        },
+        {
+          "clip": "clip06",
+          "condition": "noise",
+          "stratum": "code_switched_id_en",
+          "reference": "tolong jalankan work mode dan buka github",
+          "hypothesis": "tolong menjalankan wordmood dan buka github",
+          "wer_pct": 42.86,
+          "S": 2,
+          "D": 1,
+          "I": 0,
+          "refWords": 7
+        },
+        {
+          "clip": "clip07",
+          "condition": "noise",
+          "stratum": "code_switched_id_en",
+          "reference": "buka zoom untuk rapat online sekarang",
+          "hypothesis": "bukazoom untuk rapat online sekarang",
+          "wer_pct": 33.33,
+          "S": 1,
+          "D": 1,
+          "I": 0,
+          "refWords": 6
+        },
+        {
+          "clip": "clip09",
+          "condition": "noise",
+          "stratum": "code_switched_id_en",
+          "reference": "atur volume speaker jadi setengah lalu buka youtube",
+          "hypothesis": "atur volume speaker jadi setengah lalu kayu",
+          "wer_pct": 25.0,
+          "S": 1,
+          "D": 1,
+          "I": 0,
+          "refWords": 8
+        },
+        {
+          "clip": "clip10",
+          "condition": "noise",
+          "stratum": "code_switched_id_en",
+          "reference": "waktunya mabar buka game sama discord",
+          "hypothesis": "waktunya babar kaget sama discor",
+          "wer_pct": 66.67,
+          "S": 3,
+          "D": 1,
+          "I": 0,
+          "refWords": 6
+        },
+        {
+          "clip": "clip12",
+          "condition": "noise",
+          "stratum": "code_switched_id_en",
+          "reference": "buka spreadsheet tugas kuliah di browser",
+          "hypothesis": "bukas prinsip tugas kuliah di browser",
+          "wer_pct": 33.33,
+          "S": 2,
+          "D": 0,
+          "I": 0,
+          "refWords": 6
+        }
+      ]
+    },
+    "deepgram_nova3_keyterms_off": {
+      "label": "Deepgram Nova-3 (KT off)",
+      "source_file": "results-deepgram-off.csv",
+      "slices": {
+        "all": {
+          "n_clips": 24,
+          "ref_words": 146,
+          "substitutions": 3,
+          "deletions": 2,
+          "insertions": 0,
+          "total_errors": 5,
+          "pooled_wer_pct": 3.42,
+          "mean_clip_wer_pct": 3.41,
+          "sd_clip_wer_pct": 8.44,
+          "exact_match_count": 20,
+          "exact_match_pct": 83.33,
+          "partial_latency_median_ms": {
+            "median": 271.0,
+            "iqr": 76.0,
+            "mean": 279.79,
+            "min": 206.0,
+            "max": 378.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 321.0,
+            "iqr": 99.0,
+            "mean": 323.71,
+            "min": 208.0,
+            "max": 554.0
+          },
+          "final_latency_median_ms": {
+            "median": 316.0,
+            "iqr": 113.5,
+            "mean": 422.29,
+            "min": 242.0,
+            "max": 1128.0
+          },
+          "mean_rtf": 1.041
+        },
+        "clean": {
+          "n_clips": 12,
+          "ref_words": 73,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "total_errors": 0,
+          "pooled_wer_pct": 0.0,
+          "mean_clip_wer_pct": 0.0,
+          "sd_clip_wer_pct": 0.0,
+          "exact_match_count": 12,
+          "exact_match_pct": 100.0,
+          "partial_latency_median_ms": {
+            "median": 268.0,
+            "iqr": 93.25,
+            "mean": 274.58,
+            "min": 206.0,
+            "max": 365.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 307.0,
+            "iqr": 115.75,
+            "mean": 311.08,
+            "min": 211.0,
+            "max": 411.0
+          },
+          "final_latency_median_ms": {
+            "median": 309.0,
+            "iqr": 60.0,
+            "mean": 315.58,
+            "min": 242.0,
+            "max": 453.0
+          },
+          "mean_rtf": 1.038
+        },
+        "noise": {
+          "n_clips": 12,
+          "ref_words": 73,
+          "substitutions": 3,
+          "deletions": 2,
+          "insertions": 0,
+          "total_errors": 5,
+          "pooled_wer_pct": 6.85,
+          "mean_clip_wer_pct": 6.83,
+          "sd_clip_wer_pct": 11.12,
+          "exact_match_count": 8,
+          "exact_match_pct": 66.67,
+          "partial_latency_median_ms": {
+            "median": 279.5,
+            "iqr": 40.75,
+            "mean": 285.0,
+            "min": 207.0,
+            "max": 378.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 321.0,
+            "iqr": 65.75,
+            "mean": 336.33,
+            "min": 208.0,
+            "max": 554.0
+          },
+          "final_latency_median_ms": {
+            "median": 350.0,
+            "iqr": 426.5,
+            "mean": 529.0,
+            "min": 282.0,
+            "max": 1128.0
+          },
+          "mean_rtf": 1.043
+        },
+        "pure_id_all": {
+          "n_clips": 10,
+          "ref_words": 54,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "total_errors": 4,
+          "pooled_wer_pct": 7.41,
+          "mean_clip_wer_pct": 6.76,
+          "sd_clip_wer_pct": 11.82,
+          "exact_match_count": 7,
+          "exact_match_pct": 70.0,
+          "partial_latency_median_ms": {
+            "median": 276.5,
+            "iqr": 97.75,
+            "mean": 280.2,
+            "min": 206.0,
+            "max": 378.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 287.5,
+            "iqr": 118.75,
+            "mean": 315.2,
+            "min": 208.0,
+            "max": 470.0
+          },
+          "final_latency_median_ms": {
+            "median": 300.0,
+            "iqr": 136.5,
+            "mean": 471.1,
+            "min": 242.0,
+            "max": 1128.0
+          },
+          "mean_rtf": 1.042
+        },
+        "pure_id_clean": {
+          "n_clips": 5,
+          "ref_words": 27,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "total_errors": 0,
+          "pooled_wer_pct": 0.0,
+          "mean_clip_wer_pct": 0.0,
+          "sd_clip_wer_pct": 0.0,
+          "exact_match_count": 5,
+          "exact_match_pct": 100.0,
+          "partial_latency_median_ms": {
+            "median": 265.0,
+            "iqr": 111.0,
+            "mean": 277.0,
+            "min": 206.0,
+            "max": 365.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 270.0,
+            "iqr": 132.0,
+            "mean": 310.0,
+            "min": 211.0,
+            "max": 411.0
+          },
+          "final_latency_median_ms": {
+            "median": 299.0,
+            "iqr": 43.0,
+            "mean": 320.6,
+            "min": 242.0,
+            "max": 453.0
+          },
+          "mean_rtf": 1.043
+        },
+        "pure_id_noise": {
+          "n_clips": 5,
+          "ref_words": 27,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "total_errors": 4,
+          "pooled_wer_pct": 14.81,
+          "mean_clip_wer_pct": 13.52,
+          "sd_clip_wer_pct": 14.15,
+          "exact_match_count": 2,
+          "exact_match_pct": 40.0,
+          "partial_latency_median_ms": {
+            "median": 288.0,
+            "iqr": 58.0,
+            "mean": 283.4,
+            "min": 207.0,
+            "max": 378.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 302.0,
+            "iqr": 76.0,
+            "mean": 320.4,
+            "min": 208.0,
+            "max": 470.0
+          },
+          "final_latency_median_ms": {
+            "median": 301.0,
+            "iqr": 817.0,
+            "mean": 621.6,
+            "min": 282.0,
+            "max": 1128.0
+          },
+          "mean_rtf": 1.042
+        },
+        "code_switched_all": {
+          "n_clips": 14,
+          "ref_words": 92,
+          "substitutions": 0,
+          "deletions": 1,
+          "insertions": 0,
+          "total_errors": 1,
+          "pooled_wer_pct": 1.09,
+          "mean_clip_wer_pct": 1.02,
+          "sd_clip_wer_pct": 3.82,
+          "exact_match_count": 13,
+          "exact_match_pct": 92.86,
+          "partial_latency_median_ms": {
+            "median": 271.0,
+            "iqr": 53.5,
+            "mean": 279.5,
+            "min": 225.0,
+            "max": 354.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 331.0,
+            "iqr": 92.5,
+            "mean": 329.79,
+            "min": 235.0,
+            "max": 554.0
+          },
+          "final_latency_median_ms": {
+            "median": 329.0,
+            "iqr": 83.25,
+            "mean": 387.43,
+            "min": 251.0,
+            "max": 778.0
+          },
+          "mean_rtf": 1.039
+        },
+        "code_switched_clean": {
+          "n_clips": 7,
+          "ref_words": 46,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "total_errors": 0,
+          "pooled_wer_pct": 0.0,
+          "mean_clip_wer_pct": 0.0,
+          "sd_clip_wer_pct": 0.0,
+          "exact_match_count": 7,
+          "exact_match_pct": 100.0,
+          "partial_latency_median_ms": {
+            "median": 271.0,
+            "iqr": 87.5,
+            "mean": 272.86,
+            "min": 225.0,
+            "max": 319.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 344.0,
+            "iqr": 111.0,
+            "mean": 311.86,
+            "min": 235.0,
+            "max": 380.0
+          },
+          "final_latency_median_ms": {
+            "median": 319.0,
+            "iqr": 59.0,
+            "mean": 312.0,
+            "min": 251.0,
+            "max": 362.0
+          },
+          "mean_rtf": 1.035
+        },
+        "code_switched_noise": {
+          "n_clips": 7,
+          "ref_words": 46,
+          "substitutions": 0,
+          "deletions": 1,
+          "insertions": 0,
+          "total_errors": 1,
+          "pooled_wer_pct": 2.17,
+          "mean_clip_wer_pct": 2.04,
+          "sd_clip_wer_pct": 5.4,
+          "exact_match_count": 6,
+          "exact_match_pct": 85.71,
+          "partial_latency_median_ms": {
+            "median": 271.0,
+            "iqr": 29.0,
+            "mean": 286.14,
+            "min": 258.0,
+            "max": 354.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 329.0,
+            "iqr": 43.5,
+            "mean": 347.71,
+            "min": 260.0,
+            "max": 554.0
+          },
+          "final_latency_median_ms": {
+            "median": 387.0,
+            "iqr": 268.5,
+            "mean": 462.86,
+            "min": 290.0,
+            "max": 778.0
+          },
+          "mean_rtf": 1.044
+        }
+      },
+      "non_zero_error_clips": [
+        {
+          "clip": "clip01",
+          "condition": "noise",
+          "stratum": "pure_id",
+          "reference": "tolong nyalakan mode belajar sekarang",
+          "hypothesis": "Nyalakan mode belajar sekarang",
+          "wer_pct": 20.0,
+          "S": 0,
+          "D": 1,
+          "I": 0,
+          "refWords": 5
+        },
+        {
+          "clip": "clip03",
+          "condition": "noise",
+          "stratum": "pure_id",
+          "reference": "buka mode santai buat nonton malam ini",
+          "hypothesis": "Buka mode satu buat nonton malam ini",
+          "wer_pct": 14.29,
+          "S": 1,
+          "D": 0,
+          "I": 0,
+          "refWords": 7
+        },
+        {
+          "clip": "clip05",
+          "condition": "noise",
+          "stratum": "code_switched_id_en",
+          "reference": "nyalain gaming mode buka discord sama steam",
+          "hypothesis": "Nyalain gaming mode buka discord sama",
+          "wer_pct": 14.29,
+          "S": 0,
+          "D": 1,
+          "I": 0,
+          "refWords": 7
+        },
+        {
+          "clip": "clip08",
+          "condition": "noise",
+          "stratum": "pure_id",
+          "reference": "aktifkan mode rapat dan matikan mikrofon",
+          "hypothesis": "Aktif mode rapat dan matikan microphone.",
+          "wer_pct": 33.33,
+          "S": 2,
+          "D": 0,
+          "I": 0,
+          "refWords": 6
+        }
+      ]
+    },
+    "deepgram_nova3_keyterms_on": {
+      "label": "Deepgram Nova-3 (KT on)",
+      "source_file": "results-deepgram-on.csv",
+      "slices": {
+        "all": {
+          "n_clips": 24,
+          "ref_words": 146,
+          "substitutions": 4,
+          "deletions": 3,
+          "insertions": 0,
+          "total_errors": 7,
+          "pooled_wer_pct": 4.79,
+          "mean_clip_wer_pct": 4.94,
+          "sd_clip_wer_pct": 11.06,
+          "exact_match_count": 19,
+          "exact_match_pct": 79.17,
+          "partial_latency_median_ms": {
+            "median": 238.0,
+            "iqr": 56.5,
+            "mean": 265.0,
+            "min": 207.0,
+            "max": 556.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 256.5,
+            "iqr": 87.75,
+            "mean": 304.5,
+            "min": 207.0,
+            "max": 649.0
+          },
+          "final_latency_median_ms": {
+            "median": 308.5,
+            "iqr": 50.5,
+            "mean": 392.04,
+            "min": 223.0,
+            "max": 1135.0
+          },
+          "mean_rtf": 1.036
+        },
+        "clean": {
+          "n_clips": 12,
+          "ref_words": 73,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "total_errors": 0,
+          "pooled_wer_pct": 0.0,
+          "mean_clip_wer_pct": 0.0,
+          "sd_clip_wer_pct": 0.0,
+          "exact_match_count": 12,
+          "exact_match_pct": 100.0,
+          "partial_latency_median_ms": {
+            "median": 233.0,
+            "iqr": 74.0,
+            "mean": 271.0,
+            "min": 207.0,
+            "max": 556.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 249.0,
+            "iqr": 107.25,
+            "mean": 300.33,
+            "min": 207.0,
+            "max": 649.0
+          },
+          "final_latency_median_ms": {
+            "median": 304.5,
+            "iqr": 27.25,
+            "mean": 306.17,
+            "min": 250.0,
+            "max": 413.0
+          },
+          "mean_rtf": 1.035
+        },
+        "noise": {
+          "n_clips": 12,
+          "ref_words": 73,
+          "substitutions": 4,
+          "deletions": 3,
+          "insertions": 0,
+          "total_errors": 7,
+          "pooled_wer_pct": 9.59,
+          "mean_clip_wer_pct": 9.88,
+          "sd_clip_wer_pct": 14.22,
+          "exact_match_count": 7,
+          "exact_match_pct": 58.33,
+          "partial_latency_median_ms": {
+            "median": 250.0,
+            "iqr": 39.75,
+            "mean": 259.0,
+            "min": 214.0,
+            "max": 356.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 281.0,
+            "iqr": 49.25,
+            "mean": 308.67,
+            "min": 231.0,
+            "max": 549.0
+          },
+          "final_latency_median_ms": {
+            "median": 314.5,
+            "iqr": 224.5,
+            "mean": 477.92,
+            "min": 223.0,
+            "max": 1135.0
+          },
+          "mean_rtf": 1.038
+        },
+        "pure_id_all": {
+          "n_clips": 10,
+          "ref_words": 54,
+          "substitutions": 3,
+          "deletions": 2,
+          "insertions": 0,
+          "total_errors": 5,
+          "pooled_wer_pct": 9.26,
+          "mean_clip_wer_pct": 8.76,
+          "sd_clip_wer_pct": 15.45,
+          "exact_match_count": 7,
+          "exact_match_pct": 70.0,
+          "partial_latency_median_ms": {
+            "median": 267.0,
+            "iqr": 64.75,
+            "mean": 288.8,
+            "min": 212.0,
+            "max": 556.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 285.0,
+            "iqr": 95.25,
+            "mean": 331.1,
+            "min": 219.0,
+            "max": 649.0
+          },
+          "final_latency_median_ms": {
+            "median": 306.0,
+            "iqr": 100.75,
+            "mean": 463.8,
+            "min": 250.0,
+            "max": 1135.0
+          },
+          "mean_rtf": 1.04
+        },
+        "pure_id_clean": {
+          "n_clips": 5,
+          "ref_words": 27,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "total_errors": 0,
+          "pooled_wer_pct": 0.0,
+          "mean_clip_wer_pct": 0.0,
+          "sd_clip_wer_pct": 0.0,
+          "exact_match_count": 5,
+          "exact_match_pct": 100.0,
+          "partial_latency_median_ms": {
+            "median": 234.0,
+            "iqr": 89.0,
+            "mean": 305.4,
+            "min": 212.0,
+            "max": 556.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 247.0,
+            "iqr": 110.0,
+            "mean": 335.4,
+            "min": 219.0,
+            "max": 649.0
+          },
+          "final_latency_median_ms": {
+            "median": 290.0,
+            "iqr": 58.0,
+            "mean": 306.2,
+            "min": 250.0,
+            "max": 413.0
+          },
+          "mean_rtf": 1.038
+        },
+        "pure_id_noise": {
+          "n_clips": 5,
+          "ref_words": 27,
+          "substitutions": 3,
+          "deletions": 2,
+          "insertions": 0,
+          "total_errors": 5,
+          "pooled_wer_pct": 18.52,
+          "mean_clip_wer_pct": 17.52,
+          "sd_clip_wer_pct": 18.57,
+          "exact_match_count": 2,
+          "exact_match_pct": 40.0,
+          "partial_latency_median_ms": {
+            "median": 267.0,
+            "iqr": 12.0,
+            "mean": 272.2,
+            "min": 239.0,
+            "max": 309.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 286.0,
+            "iqr": 71.0,
+            "mean": 326.8,
+            "min": 279.0,
+            "max": 430.0
+          },
+          "final_latency_median_ms": {
+            "median": 318.0,
+            "iqr": 778.0,
+            "mean": 621.4,
+            "min": 288.0,
+            "max": 1135.0
+          },
+          "mean_rtf": 1.042
+        },
+        "code_switched_all": {
+          "n_clips": 14,
+          "ref_words": 92,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "total_errors": 2,
+          "pooled_wer_pct": 2.17,
+          "mean_clip_wer_pct": 2.21,
+          "sd_clip_wer_pct": 5.64,
+          "exact_match_count": 12,
+          "exact_match_pct": 85.71,
+          "partial_latency_median_ms": {
+            "median": 232.0,
+            "iqr": 33.25,
+            "mean": 248.0,
+            "min": 207.0,
+            "max": 356.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 254.0,
+            "iqr": 33.25,
+            "mean": 285.5,
+            "min": 207.0,
+            "max": 549.0
+          },
+          "final_latency_median_ms": {
+            "median": 308.5,
+            "iqr": 22.25,
+            "mean": 340.79,
+            "min": 223.0,
+            "max": 661.0
+          },
+          "mean_rtf": 1.034
+        },
+        "code_switched_clean": {
+          "n_clips": 7,
+          "ref_words": 46,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "total_errors": 0,
+          "pooled_wer_pct": 0.0,
+          "mean_clip_wer_pct": 0.0,
+          "sd_clip_wer_pct": 0.0,
+          "exact_match_count": 7,
+          "exact_match_pct": 100.0,
+          "partial_latency_median_ms": {
+            "median": 232.0,
+            "iqr": 42.5,
+            "mean": 246.43,
+            "min": 207.0,
+            "max": 317.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 251.0,
+            "iqr": 63.0,
+            "mean": 275.29,
+            "min": 207.0,
+            "max": 421.0
+          },
+          "final_latency_median_ms": {
+            "median": 308.0,
+            "iqr": 15.0,
+            "mean": 306.14,
+            "min": 291.0,
+            "max": 320.0
+          },
+          "mean_rtf": 1.032
+        },
+        "code_switched_noise": {
+          "n_clips": 7,
+          "ref_words": 46,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "total_errors": 2,
+          "pooled_wer_pct": 4.35,
+          "mean_clip_wer_pct": 4.42,
+          "sd_clip_wer_pct": 7.58,
+          "exact_match_count": 5,
+          "exact_match_pct": 71.43,
+          "partial_latency_median_ms": {
+            "median": 232.0,
+            "iqr": 25.5,
+            "mean": 249.57,
+            "min": 214.0,
+            "max": 356.0
+          },
+          "partial_latency_p95_ms": {
+            "median": 254.0,
+            "iqr": 21.0,
+            "mean": 295.71,
+            "min": 231.0,
+            "max": 549.0
+          },
+          "final_latency_median_ms": {
+            "median": 311.0,
+            "iqr": 157.5,
+            "mean": 375.43,
+            "min": 223.0,
+            "max": 661.0
+          },
+          "mean_rtf": 1.036
+        }
+      },
+      "non_zero_error_clips": [
+        {
+          "clip": "clip01",
+          "condition": "noise",
+          "stratum": "pure_id",
+          "reference": "tolong nyalakan mode belajar sekarang",
+          "hypothesis": "Silakan Mode Belajar sekarang.",
+          "wer_pct": 40.0,
+          "S": 1,
+          "D": 1,
+          "I": 0,
+          "refWords": 5
+        },
+        {
+          "clip": "clip03",
+          "condition": "noise",
+          "stratum": "pure_id",
+          "reference": "buka mode santai buat nonton malam ini",
+          "hypothesis": "Buka Mode Buat Nonton Malam Ini",
+          "wer_pct": 14.29,
+          "S": 0,
+          "D": 1,
+          "I": 0,
+          "refWords": 7
+        },
+        {
+          "clip": "clip04",
+          "condition": "noise",
+          "stratum": "code_switched_id_en",
+          "reference": "buka spotify sama visual studio code",
+          "hypothesis": "Buka Spotify sama Visual Steudiocode. Code.",
+          "wer_pct": 16.67,
+          "S": 1,
+          "D": 0,
+          "I": 0,
+          "refWords": 6
+        },
+        {
+          "clip": "clip05",
+          "condition": "noise",
+          "stratum": "code_switched_id_en",
+          "reference": "nyalain gaming mode buka discord sama steam",
+          "hypothesis": "Nyalain Gaming Mode, buka Discord sama",
+          "wer_pct": 14.29,
+          "S": 0,
+          "D": 1,
+          "I": 0,
+          "refWords": 7
+        },
+        {
+          "clip": "clip08",
+          "condition": "noise",
+          "stratum": "pure_id",
+          "reference": "aktifkan mode rapat dan matikan mikrofon",
+          "hypothesis": "Aktif Mode Rapat dan matikan microphone.",
+          "wer_pct": 33.33,
+          "S": 2,
+          "D": 0,
+          "I": 0,
+          "refWords": 6
+        }
+      ]
+    }
+  },
+  "questionnaire": {
+    "source_file": "Questionnaire Flowy (Responses) - Form Responses 1.csv",
+    "n_respondents": 7,
+    "participant_ids": [
+      "U1",
+      "U2",
+      "U3",
+      "U4",
+      "U5",
+      "U6",
+      "U7"
+    ],
+    "demographics": {
+      "occupations": {
+        "Mahasiswa": 6,
+        "Pelajar": 1
+      },
+      "operating_systems": {
+        "Windows 11": 3,
+        "Windows 10": 2,
+        "Arch Linux": 1,
+        "Fedora Linux": 1
+      },
+      "prior_pc_voice_assistant": {
+        "Tidak": 6,
+        "Ya": 1
+      },
+      "repetitive_app_opening_freq": {
+        "mean": 4.86,
+        "sd": 0.38,
+        "min": 4,
+        "max": 5
+      }
+    },
+    "likert_items": [
+      {
+        "col_index": 6,
+        "label": "Activation clarity",
+        "prompt_id": "Cara mengaktifkan input suara dan menghentikannya mudah dipahami.",
+        "n": 7,
+        "mean": 4.43,
+        "sd": 0.79,
+        "median": 5,
+        "min": 3,
+        "max": 5,
+        "ge_4_count": 6
+      },
+      {
+        "col_index": 7,
+        "label": "Dynamic Island UI",
+        "prompt_id": "Tampilan Dynamic Island (teks live, gelombang suara, status Paused, dan pilihan routine) jelas dan tidak mengganggu aktivitas di layar.",
+        "n": 7,
+        "mean": 4.43,
+        "sd": 0.79,
+        "median": 5,
+        "min": 3,
+        "max": 5,
+        "ge_4_count": 6
+      },
+      {
+        "col_index": 8,
+        "label": "Perceived responsiveness",
+        "prompt_id": "Teks transkripsi muncul dengan cepat saat saya masih berbicara (terasa real-time).",
+        "n": 7,
+        "mean": 4.43,
+        "sd": 0.79,
+        "median": 5,
+        "min": 3,
+        "max": 5,
+        "ge_4_count": 6
+      },
+      {
+        "col_index": 9,
+        "label": "Auto-Pause / Continue",
+        "prompt_id": "Perpindahan otomatis saat saya berhenti sebentar (Auto-Pause) lalu lanjut bicara (Auto-Continue) terasa mulus dan natural.",
+        "n": 7,
+        "mean": 4.43,
+        "sd": 0.79,
+        "median": 5,
+        "min": 3,
+        "max": 5,
+        "ge_4_count": 6
+      },
+      {
+        "col_index": 10,
+        "label": "Transcription accuracy",
+        "prompt_id": "Kata-kata yang saya ucapkan ditranskripsi dengan akurat.",
+        "n": 7,
+        "mean": 4.43,
+        "sd": 0.79,
+        "median": 5,
+        "min": 3,
+        "max": 5,
+        "ge_4_count": 6
+      },
+      {
+        "col_index": 11,
+        "label": "Bilingual / app-name accuracy",
+        "prompt_id": "Istilah bahasa Inggris atau nama aplikasi (seperti Spotify, VS Code, Work Mode) dapat dikenali dengan baik.",
+        "n": 7,
+        "mean": 4.57,
+        "sd": 0.79,
+        "median": 5,
+        "min": 3,
+        "max": 5,
+        "ge_4_count": 6
+      },
+      {
+        "col_index": 12,
+        "label": "Routine matching",
+        "prompt_id": "Flowy berhasil mencocokkan perintah suara saya dengan routine yang tepat.",
+        "n": 7,
+        "mean": 4.0,
+        "sd": 1.53,
+        "median": 5,
+        "min": 1,
+        "max": 5,
+        "ge_4_count": 5
+      },
+      {
+        "col_index": 13,
+        "label": "Overall satisfaction",
+        "prompt_id": "Secara keseluruhan, saya puas dengan Flowy dan aplikasi ini membantu mempercepat rutinitas harian saya.",
+        "n": 7,
+        "mean": 4.0,
+        "sd": 1.53,
+        "median": 5,
+        "min": 1,
+        "max": 5,
+        "ge_4_count": 5
+      }
+    ],
+    "qualitative_anonymized": [
+      {
+        "participant_id": "U1",
+        "most_helpful": "Membantu rutinitas",
+        "issues_encountered": "Tidak ada",
+        "misrecognized_terms": "Belum",
+        "suggestions": "Tidak ada"
+      },
+      {
+        "participant_id": "U2",
+        "most_helpful": "Mencari info saat sedang multitasking",
+        "issues_encountered": "tidak ada",
+        "misrecognized_terms": "tidak ada",
+        "suggestions": "-"
+      },
+      {
+        "participant_id": "U3",
+        "most_helpful": "Fitur transkrip bahasa",
+        "issues_encountered": "Setelah stop, program selalu mengembalikan error \"No matching routine found for \"XXX\"\"",
+        "misrecognized_terms": "Saya ada tes dengan bilang \"P\". Namun, sistem menganggapkan \"Pak\"",
+        "suggestions": "Bisa diperbaiki error No Matching Routine nya"
+      },
+      {
+        "participant_id": "U4",
+        "most_helpful": "ngga bisa coba karena arch linux ngga support .exe (kalo pake wine juga ngga bisa karena itu di setup.exe jadi hasil setupnya bakal ke savenya ke environment winenya)",
+        "issues_encountered": "ngga bisa coba karena arch linux ngga support .exe (kalo pake wine juga ngga bisa karena itu di setup.exe jadi hasil setupnya bakal ke savenya ke environment winenya)",
+        "misrecognized_terms": "ngga bisa coba karena arch linux ngga support .exe (kalo pake wine juga ngga bisa karena itu di setup.exe jadi hasil setupnya bakal ke savenya ke environment winenya)",
+        "suggestions": "tambahin versi linux / portable version jadi .exe nya"
+      },
+      {
+        "participant_id": "U5",
+        "most_helpful": "ya main fiturnya",
+        "issues_encountered": "delay sih",
+        "misrecognized_terms": ".",
+        "suggestions": "."
+      },
+      {
+        "participant_id": "U6",
+        "most_helpful": "Menjalankan script dengan speech recognition",
+        "issues_encountered": "Lag tapi mungkin karena device",
+        "misrecognized_terms": "Tidak",
+        "suggestions": "Semakin banyak app yang bisa dibuka"
+      },
+      {
+        "participant_id": "U7",
+        "most_helpful": "Fitur membuka template workspace dari suara",
+        "issues_encountered": "kadang-kadang tidak akurat",
+        "misrecognized_terms": "ada, spreadsheet",
+        "suggestions": "meningkatkan akurasi pengenalan kata"
+      }
+    ],
+    "column_count": 18
+  }
+}
