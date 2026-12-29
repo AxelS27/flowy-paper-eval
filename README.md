@@ -8,7 +8,7 @@ This evaluation builds upon **Flowy v1.0.5** ([AxelS27/flowy](https://github.com
 
 ## Included Evaluation Artifacts
 
-- `results-zipformer.csv`, `results-deepgram-off.csv`, `results-deepgram-on.csv`: 72 streaming ASR session logs (24 WAV clips × 3 configurations) recorded on AMD Ryzen 9 8945H (16 GB RAM, Windows 11 Home, Node.js v22.23.2).
+- `results-zipformer.csv`, `results-deepgram-off.csv`, `results-deepgram-on.csv`: 72 streaming ASR session logs (24 WAV clips × 3 configurations; Deepgram Nova-3 uses `language=id`, and `results-zipformer.csv` logs the default CLI flag `keyterms=on` even though `SherpaOnnxStreamingProvider` ignores keyterms) recorded on AMD Ryzen 9 8945H (16 GB RAM, Windows 11 Home, Node.js v22.23.2).
 - `results-whisper-small.csv`, `results-whisper-base.csv`, `eval/results-whisper-small.json`, `eval/results-whisper-base.json`: buffered (non-streaming) local multilingual INT8 CPU baselines (`faster-whisper` via CTranslate2) evaluated on the same 24 WAV clips.
 - `data/clean/*.wav` & `data/noise/*.wav`: 12 base voice commands recorded on a smartphone built-in microphone (mono 16 kHz 16-bit PCM; quiet 61.78 s total, stationary fan/AC noise 61.44 s total).
 - `eval/eval_whisper_baseline.py`: reproducible script for the buffered `faster-whisper` (`base` and `small`, INT8) local baselines.
