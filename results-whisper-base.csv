@@ -1,0 +1,25 @@
+provider,condition,clip,stratum,language,reference,hypothesis,wer,substitutions,deletions,insertions,refWords,audioSec,wallSec,rtf
+faster-whisper-base-int8,clean,clip01,pure_id,id,tolong nyalakan mode belajar sekarang,tolong nyalakan modi belajar sekarang,0.2,1,0,0,5,3.69,0.454,0.123
+faster-whisper-base-int8,clean,clip02,pure_id,id,waktunya mulai kerja hari ini,waktunya mulai kerja hari ini,0.0,0,0,0,5,4.18,0.382,0.091
+faster-whisper-base-int8,clean,clip03,pure_id,id,buka mode santai buat nonton malam ini,buka modesan tai buat nonton malam ini,0.2857,2,0,0,7,6.17,0.39,0.063
+faster-whisper-base-int8,clean,clip04,code_switched_id_en,id,buka spotify sama visual studio code,Bukas Spotify sama visual studio code.,0.1667,1,0,0,6,5.65,0.385,0.068
+faster-whisper-base-int8,clean,clip05,code_switched_id_en,id,nyalain gaming mode buka discord sama steam,nyalain gaming mode bukan discord sama steam,0.1429,1,0,0,7,6.17,0.39,0.063
+faster-whisper-base-int8,clean,clip06,code_switched_id_en,id,tolong jalankan work mode dan buka github,Tolong jalankan wark mode dan buka github.,0.1429,1,0,0,7,5.59,0.44,0.079
+faster-whisper-base-int8,clean,clip07,code_switched_id_en,id,buka zoom untuk rapat online sekarang,Buka zoom untuk rapat online sekarang.,0.0,0,0,0,6,5.18,0.405,0.078
+faster-whisper-base-int8,clean,clip08,pure_id,id,aktifkan mode rapat dan matikan mikrofon,aktifkan modi rapat dan matikan mikrofon.,0.1667,1,0,0,6,5.35,0.411,0.077
+faster-whisper-base-int8,clean,clip09,code_switched_id_en,id,atur volume speaker jadi setengah lalu buka youtube,Ataur volume speaker jadi stengah lalu buka youtube.,0.25,2,0,0,8,5.18,0.408,0.079
+faster-whisper-base-int8,clean,clip10,code_switched_id_en,id,waktunya mabar buka game sama discord,waktunya mabar buka game sama discord,0.0,0,0,0,6,5.18,0.386,0.075
+faster-whisper-base-int8,clean,clip11,pure_id,id,kunci layar komputer sekarang,Kunci layar komputer sekarang,0.0,0,0,0,4,4.52,0.372,0.082
+faster-whisper-base-int8,clean,clip12,code_switched_id_en,id,buka spreadsheet tugas kuliah di browser,Buka spreadsheet utugas kuliah di browser.,0.1667,1,0,0,6,4.91,0.396,0.081
+faster-whisper-base-int8,noise,clip01,pure_id,id,tolong nyalakan mode belajar sekarang,Pulaung nyalakan muda belajar sekarang.,0.4,2,0,0,5,6.42,0.404,0.063
+faster-whisper-base-int8,noise,clip02,pure_id,id,waktunya mulai kerja hari ini,buat dunia mulai ke jah hari ini,0.8,2,0,2,5,4.18,0.397,0.095
+faster-whisper-base-int8,noise,clip03,pure_id,id,buka mode santai buat nonton malam ini,buka mau disatai buat nonton malam ini,0.2857,2,0,0,7,5.91,0.404,0.068
+faster-whisper-base-int8,noise,clip04,code_switched_id_en,id,buka spotify sama visual studio code,Bu Kaspotify sama Fisual Studio Code,0.5,3,0,0,6,5.57,1.734,0.311
+faster-whisper-base-int8,noise,clip05,code_switched_id_en,id,nyalain gaming mode buka discord sama steam,nyalain gaming mode bukan discord sama Steam,0.1429,1,0,0,7,6.27,0.815,0.13
+faster-whisper-base-int8,noise,clip06,code_switched_id_en,id,tolong jalankan work mode dan buka github,Pemulung jalankan huat-mut dan buka jifab,0.5714,4,0,0,7,4.61,2.059,0.447
+faster-whisper-base-int8,noise,clip07,code_switched_id_en,id,buka zoom untuk rapat online sekarang,buka zoom untuk rapat nolak sekarang,0.1667,1,0,0,6,4.48,0.386,0.086
+faster-whisper-base-int8,noise,clip08,pure_id,id,aktifkan mode rapat dan matikan mikrofon,aktifkan muda rapat dan matikan mikrofon,0.1667,1,0,0,6,6.85,0.402,0.059
+faster-whisper-base-int8,noise,clip09,code_switched_id_en,id,atur volume speaker jadi setengah lalu buka youtube,atau volums figure jadi stengah di lalu muka youtube,0.75,5,0,1,8,5.03,1.822,0.362
+faster-whisper-base-int8,noise,clip10,code_switched_id_en,id,waktunya mabar buka game sama discord,"waktu nya mabar, ke game sampe discord",0.6667,3,0,1,6,4.86,1.592,0.327
+faster-whisper-base-int8,noise,clip11,pure_id,id,kunci layar komputer sekarang,Putih layar berputar skara.,0.75,3,0,0,4,3.39,1.447,0.427
+faster-whisper-base-int8,noise,clip12,code_switched_id_en,id,buka spreadsheet tugas kuliah di browser,Bukka spred setu-bukas kuliah di brosar.,0.8333,4,0,1,6,3.86,0.422,0.109

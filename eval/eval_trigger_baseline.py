@@ -30,8 +30,11 @@ def match_triggers(text: str):
 
 
 def main():
-    rd_path = Path(__file__).resolve().parent / "router-eval-72.json"
+    eval_dir = Path(__file__).resolve().parent
+    rd_path = eval_dir / "router-eval-72.json"
     rd = json.loads(rd_path.read_text(encoding="utf-8"))
+    expected_by_clip = {r["clip"]: r["expected"] for r in rd["per_run"]}
+
     for eng in ("zipformer", "dg_off", "dg_on"):
         runs = [r for r in rd["per_run"] if r["eng"] == eng]
         in_ok = in_amb = in_no = in_wrong = out_no = out_amb = out_over = 0
@@ -54,7 +57,38 @@ def main():
                 else:
                     out_over += 1
         print(
-            f"{eng:10s} | IN(16): exact={in_ok} ({100*in_ok/16:.1f}%) amb={in_amb} no={in_no} wrong={in_wrong} "
+            f"{eng:13s} | IN(16): exact={in_ok} ({100*in_ok/16:.1f}%) amb={in_amb} no={in_no} wrong={in_wrong} "
+            f"| OUT(8): no={out_no} amb={out_amb} over={out_over}"
+        )
+
+    for wname in ("small", "base"):
+        wp = eval_dir / f"results-whisper-{wname}.json"
+        if not wp.is_file():
+            continue
+        wd = json.loads(wp.read_text(encoding="utf-8"))
+        in_ok = in_amb = in_no = in_wrong = out_no = out_amb = out_over = 0
+        for r in wd["rows"]:
+            exp = expected_by_clip[r["clip"]]
+            st, val = match_triggers(r["hypothesis"])
+            if exp is not None:
+                if st == "match" and val == exp:
+                    in_ok += 1
+                elif st == "ambiguous":
+                    in_amb += 1
+                elif st == "no_match":
+                    in_no += 1
+                else:
+                    in_wrong += 1
+            else:
+                if st == "no_match":
+                    out_no += 1
+                elif st == "ambiguous":
+                    out_amb += 1
+                else:
+                    out_over += 1
+        label = f"whisper_{wname}"
+        print(
+            f"{label:13s} | IN(16): exact={in_ok} ({100*in_ok/16:.1f}%) amb={in_amb} no={in_no} wrong={in_wrong} "
             f"| OUT(8): no={out_no} amb={out_amb} over={out_over}"
         )
 

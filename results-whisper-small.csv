@@ -1,0 +1,25 @@
+provider,condition,clip,stratum,language,reference,hypothesis,wer,substitutions,deletions,insertions,refWords,audioSec,wallSec,rtf
+faster-whisper-small-int8,clean,clip01,pure_id,id,tolong nyalakan mode belajar sekarang,Tolong nyalakan mode belajar sekarang.,0.0,0,0,0,5,3.69,1.213,0.329
+faster-whisper-small-int8,clean,clip02,pure_id,id,waktunya mulai kerja hari ini,Waktunya mulai kerja hari ini,0.0,0,0,0,5,4.18,1.164,0.278
+faster-whisper-small-int8,clean,clip03,pure_id,id,buka mode santai buat nonton malam ini,Buka Mode Santai buat nonton malam ini.,0.0,0,0,0,7,6.17,1.259,0.204
+faster-whisper-small-int8,clean,clip04,code_switched_id_en,id,buka spotify sama visual studio code,Buka Spotify sama Visual Studio Code.,0.0,0,0,0,6,5.65,1.198,0.212
+faster-whisper-small-int8,clean,clip05,code_switched_id_en,id,nyalain gaming mode buka discord sama steam,Nyalain gaming mode buka diskor sama tim.,0.2857,2,0,0,7,6.17,1.225,0.199
+faster-whisper-small-int8,clean,clip06,code_switched_id_en,id,tolong jalankan work mode dan buka github,Tolong jalankan Work Mode dan buka GitHub.,0.0,0,0,0,7,5.59,1.225,0.219
+faster-whisper-small-int8,clean,clip07,code_switched_id_en,id,buka zoom untuk rapat online sekarang,Buka zoom untuk rapat online sekarang.,0.0,0,0,0,6,5.18,1.28,0.247
+faster-whisper-small-int8,clean,clip08,pure_id,id,aktifkan mode rapat dan matikan mikrofon,Aktifkan mode rapat dan matikan mikrofon.,0.0,0,0,0,6,5.35,1.244,0.232
+faster-whisper-small-int8,clean,clip09,code_switched_id_en,id,atur volume speaker jadi setengah lalu buka youtube,Atur volume speaker jadi setengah lalu buka youtube.,0.0,0,0,0,8,5.18,1.227,0.237
+faster-whisper-small-int8,clean,clip10,code_switched_id_en,id,waktunya mabar buka game sama discord,Waktunya membuka game sama discord,0.3333,1,1,0,6,5.18,1.147,0.221
+faster-whisper-small-int8,clean,clip11,pure_id,id,kunci layar komputer sekarang,Kunci layar komputer sekarang.,0.0,0,0,0,4,4.52,1.22,0.27
+faster-whisper-small-int8,clean,clip12,code_switched_id_en,id,buka spreadsheet tugas kuliah di browser,Buka spreadsheet untuk gas kuliah di browser.,0.3333,1,0,1,6,4.91,1.201,0.245
+faster-whisper-small-int8,noise,clip01,pure_id,id,tolong nyalakan mode belajar sekarang,Tolong nyalakan mau dibelajar sekarang.,0.4,2,0,0,5,6.42,1.231,0.192
+faster-whisper-small-int8,noise,clip02,pure_id,id,waktunya mulai kerja hari ini,Waktunya mulai kerja hari ini,0.0,0,0,0,5,4.18,1.174,0.281
+faster-whisper-small-int8,noise,clip03,pure_id,id,buka mode santai buat nonton malam ini,Buka mode santai buat nonton malam ini.,0.0,0,0,0,7,5.91,1.233,0.209
+faster-whisper-small-int8,noise,clip04,code_switched_id_en,id,buka spotify sama visual studio code,Buka Spotify sama Visual Studio Code,0.0,0,0,0,6,5.57,1.175,0.211
+faster-whisper-small-int8,noise,clip05,code_switched_id_en,id,nyalain gaming mode buka discord sama steam,Nyalain gaming mode Buka Discord sama Steam,0.0,0,0,0,7,6.27,1.267,0.202
+faster-whisper-small-int8,noise,clip06,code_switched_id_en,id,tolong jalankan work mode dan buka github,Tolong jalankan wad mode dan muka github,0.2857,2,0,0,7,4.61,1.27,0.276
+faster-whisper-small-int8,noise,clip07,code_switched_id_en,id,buka zoom untuk rapat online sekarang,Buka zoom untuk rapat perlang sekarang,0.1667,1,0,0,6,4.48,1.208,0.27
+faster-whisper-small-int8,noise,clip08,pure_id,id,aktifkan mode rapat dan matikan mikrofon,Aktifkan mode rapat dan matikan mikrofon,0.0,0,0,0,6,6.85,1.235,0.18
+faster-whisper-small-int8,noise,clip09,code_switched_id_en,id,atur volume speaker jadi setengah lalu buka youtube,atau follow speaker jadi setengah lalu buka youtube,0.25,2,0,0,8,5.03,1.217,0.242
+faster-whisper-small-int8,noise,clip10,code_switched_id_en,id,waktunya mabar buka game sama discord,"Waktunya mabar, buka game sama diskor.",0.1667,1,0,0,6,4.86,1.242,0.255
+faster-whisper-small-int8,noise,clip11,pure_id,id,kunci layar komputer sekarang,Kucil layar koh putar sekarang,0.75,2,0,1,4,3.39,1.201,0.354
+faster-whisper-small-int8,noise,clip12,code_switched_id_en,id,buka spreadsheet tugas kuliah di browser,Buka spreadsheet tugas kuliah di browser.,0.0,0,0,0,6,3.86,1.243,0.322
