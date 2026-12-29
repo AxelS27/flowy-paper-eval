@@ -12,7 +12,7 @@ This evaluation builds upon **Flowy v1.0.5** ([AxelS27/flowy](https://github.com
 - `results-whisper-small.csv`, `results-whisper-base.csv`, `eval/results-whisper-small.json`, `eval/results-whisper-base.json`: buffered (non-streaming) local multilingual INT8 CPU baselines (`faster-whisper` via CTranslate2) evaluated on the same 24 WAV clips.
 - `data/clean/*.wav` & `data/noise/*.wav`: 12 base voice commands recorded on a smartphone built-in microphone (mono 16 kHz 16-bit PCM; quiet 61.78 s total, stationary fan/AC noise 61.44 s total).
 - `eval/eval_whisper_baseline.py`: reproducible script for the buffered `faster-whisper` (`base` and `small`, INT8) local baselines.
-- `eval/eval_router_72.cjs`: reproducible script evaluating all 72 ASR transcripts against Flowy's four default active routines (`Deep Focus`, `Gaming Zone`, `Stealth Meeting`, `Night Chill`) in online (`gemini-2.5-flash`, caching unique transcripts) and built-in offline (`Stage 1 + Stage 4`) modes.
+- `eval/eval_router_72.cjs`: reproducible script evaluating all 72 ASR transcripts against Flowy's four default active routines (`Deep Focus`, `Gaming Zone`, `Stealth Meeting`, `Night Chill`) in online (configured with the legacy `gemini-2.5-flash` ID, which Google's Gemini API automatically redirects to `gemini-3.5-flash-lite` as of Dec. 1, 2026, verified via `response.modelVersion`; caching unique transcripts) and built-in offline (`Stage 1 + Stage 4`) modes.
 - `eval/eval_trigger_baseline.py`: deterministic word-boundary trigger-phrase offline baseline across all 16 default routine triggers (streaming and buffered transcripts).
 - `eval/router-eval-72.json`: recorded 72-run routing outcomes and unique-call latencies.
 - `eval/metrics-ledger.json`: aggregated ASR summary metrics.
